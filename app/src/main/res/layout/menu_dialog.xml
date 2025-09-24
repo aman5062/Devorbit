@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal">
+
+<LinearLayout
+    android:layout_width="250dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/menu_box"
+    android:background="@color/theme_color"
+    android:gravity="center_horizontal">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="10dp"
+    android:background="#C6C2C2">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="20dp"
+    android:background="#C6C2C2"
+    android:gravity="end">
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/baseline_close_24"
+        android:id="@+id/close"/>
+
+</LinearLayout>
+    <androidx.cardview.widget.CardView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        app:cardCornerRadius="100dp"
+        android:layout_marginTop="10dp">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/avatar"/>
+    </androidx.cardview.widget.CardView>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/aclonica"
+        android:textSize="18sp"
+        android:text="Hello user,"
+        android:id="@+id/hUser"/>
+
+</LinearLayout>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:text="Java"
+    android:id="@+id/java"
+    android:gravity="center"
+    android:padding="10dp"
+    android:fontFamily="@font/aclonica"
+    android:textSize="24sp"
+    android:drawableEnd="@drawable/baseline_arrow_right_alt_24"
+    android:drawableStart="@drawable/java_svgrepo_com"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="DSA"
+        android:gravity="center"
+        android:padding="10dp"
+        android:fontFamily="@font/aclonica"
+        android:textSize="24sp"
+        android:drawableEnd="@drawable/baseline_arrow_right_alt_24"
+        android:drawableStart="@drawable/java_svgrepo_com"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Android Development"
+        android:gravity="center"
+        android:padding="10dp"
+        android:fontFamily="@font/aclonica"
+        android:textSize="24sp"
+        android:drawableEnd="@drawable/baseline_arrow_right_alt_24"
+        android:drawableStart="@drawable/android_color_svgrepo_com"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="MERN"
+        android:gravity="center"
+        android:padding="10dp"
+        android:fontFamily="@font/aclonica"
+        android:textSize="24sp"
+        android:drawableEnd="@drawable/baseline_arrow_right_alt_24"
+        android:drawableStart="@drawable/react_svgrepo_com"/>
+
+
+
+    <TextView
+        android:layout_marginTop="220dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/primary"
+        android:textColor="@color/white"
+        android:text="Logout"
+        android:id="@+id/logout"
+        android:padding="10dp"
+        android:fontFamily="@font/aclonica"
+        android:textSize="24sp"
+        android:drawableEnd="@drawable/baseline_arrow_right_alt_white"/>
+
+</LinearLayout>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    android:id="@+id/cancel_box">
+
+</LinearLayout>
+
+</LinearLayout>
